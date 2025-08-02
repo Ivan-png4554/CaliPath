@@ -1,0 +1,19 @@
+.calipath{
+  width: 100%;
+  height: 100%;
+}
+
+.header{
+  display: flex;
+}
+
+.logo{
+  flex:2;
+  border-style: solid;
+  max-width: 500px;
+}
+
+.left-black,.middle-black{
+  background-color: black;
+  flex: 1;       
+}
